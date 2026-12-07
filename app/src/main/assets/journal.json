@@ -1,5 +1,26 @@
 [
   {
+    "pr": 60,
+    "version": null,
+    "date": "2026-12-07",
+    "titre": "⛰️ Nouveau modèle : MountAIn",
+    "sert": "Animation ciné du logo MountAIn au dos.",
+    "essentiel": [
+      "🌅 Les deux montagnes se lèvent",
+      "✨ Reflet + étoile au sommet",
+      "🔤 Le logo devient le M et « MountAIn » défile"
+    ],
+    "sections": [
+      {
+        "titre": "Détail",
+        "points": [
+          "🔁 Retour du logo en scintillement, puis fondu",
+          "⏸️ Pause avant de rejouer réglable"
+        ]
+      }
+    ]
+  },
+  {
     "pr": 59,
     "version": null,
     "date": "2026-11-24",
